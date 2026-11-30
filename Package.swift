@@ -27,8 +27,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "XMediator",
-            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediator/XMediator-1.181.1.zip",
-            checksum: "c6a035d1fcf79aeb2d82636fa124f8c5c32a9b145119c70a0b14f76030c64d82"
+            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediator/XMediator-1.182.0.zip",
+            checksum: "c46331e2085e87712ac64f85a6465b646d521c346264a5726ffa58bb3fbaad8f"
         ),
         .binaryTarget(
             name: "XMediatorSQLite",
