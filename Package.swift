@@ -22,13 +22,15 @@ let package = Package(
                 .linkedFramework("Network"),
                 .linkedFramework("OSLog"),
                 .linkedFramework("MetricKit"),
+                .linkedFramework("CryptoKit"),
+                .linkedFramework("Security"),
                 .linkedLibrary("z"),
             ]
         ),
         .binaryTarget(
             name: "XMediator",
-            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediator/XMediator-1.184.1.zip",
-            checksum: "9076abc8354967d4b5a9825f3bce8544bbe1782e15c42b87e82cf3b090f230d1"
+            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediator/XMediator-1.185.2.zip",
+            checksum: "b4104fd7515ea92492442d54184aef3eac466c0edcad4b5e3af59988ddf0198f"
         ),
         .binaryTarget(
             name: "XMediatorSQLite",
